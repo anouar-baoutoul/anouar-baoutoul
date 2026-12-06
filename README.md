@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Animated Banner -->
-<img src="./assets/banner.gif" width="85%" alt="Never Give Up"/>
-
+<img src="./banner.gif" width="85%" alt="Never Give Up"/>
 <h1>🔥 NEVER GIVE UP 🔥</h1>
 <!-- Typing Animation -->
 <a href="https://github.com/anouar-baoutoul">
